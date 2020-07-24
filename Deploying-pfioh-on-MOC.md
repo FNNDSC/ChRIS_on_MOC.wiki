@@ -1,1 +1,0 @@
-Steps to deploy pfioh on Openshift MOC
